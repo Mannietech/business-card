@@ -1,0 +1,51 @@
+body {
+  margin: 20px;
+
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.avatar {
+  width: 150px;
+  box-shadow: inset;
+  border-radius: 50%;
+  animation: backwards;
+  animation-duration: 5s;
+  animation-play-state: running;
+}
+
+.card {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  background: #69dc9e;
+  color: black;
+  border-bottom: 6px solid #14281d;
+  border: 2px solid #f5fbef;
+
+  /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.border-blue {
+  border: 1px dotted #c9e3ac;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
